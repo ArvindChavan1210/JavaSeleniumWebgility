@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MyTestSuite">
+	<parameter name="browser" value="chrome" />
+	<parameter name="store" value="gilli" />
+	<test name="Shopify">
+		<classes>
+			<class name="Org.SeleniumJava.ShopifyMewebg.createPaidOrders" />
+		</classes>
+	</test>
+</suite>

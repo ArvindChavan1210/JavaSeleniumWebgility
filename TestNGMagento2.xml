@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MyTestSuite" parallel="false">
+
+    <!-- Global browser parameter -->
+    <parameter name="browser" value="firefox" />
+
+    <test name="Magento2">
+        <classes>
+            <class name="Org.SeleniumJava.Magento2.generalMagento2">
+                <methods>
+                    <!--include name="addRandomProducts" /-->
+                    <!-- <exclude name="cancelOrder" /> -->
+                </methods>
+            </class>
+            <!-- Uncomment if you need to include random order tests -->
+            <class name="Org.SeleniumJava.Magento2.magento2RandomOrder" />
+        </classes>
+    </test>
+
+</suite>

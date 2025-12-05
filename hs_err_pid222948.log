@@ -1,0 +1,219 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 264241152 bytes for G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3548), pid=222948, tid=215012
+#
+# JRE version:  (17.0.12+8) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (17.0.12+8-LTS-286, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -ea -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -XX:+ShowCodeDetailsInExceptionMessages org.testng.remote.RemoteTestNG -serport 61961 -protocol json -d D:\Maven\SeleniumJava\test-output D:\Maven\SeleniumJava\TestNGilli.xml
+
+Host: 12th Gen Intel(R) Core(TM) i5-1235U, 12 cores, 15G,  Windows 11 , 64 bit Build 26100 (10.0.26100.5074)
+Time: Tue Oct  7 19:29:11 2025 India Standard Time elapsed time: 2.120582 seconds (0d 0h 0m 2s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001e6da642b00):  JavaThread "Unknown thread" [_thread_in_vm, id=215012, stack(0x00000021eed00000,0x00000021eee00000)]
+
+Stack: [0x00000021eed00000,0x00000021eee00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x67a04a]
+V  [jvm.dll+0x7da4ed]
+V  [jvm.dll+0x7dbe33]
+V  [jvm.dll+0x7dc4a3]
+V  [jvm.dll+0x24508f]
+V  [jvm.dll+0x677089]
+V  [jvm.dll+0x66bd32]
+V  [jvm.dll+0x301fa6]
+V  [jvm.dll+0x309546]
+V  [jvm.dll+0x359d2e]
+V  [jvm.dll+0x359f5f]
+V  [jvm.dll+0x2d9078]
+V  [jvm.dll+0x2d9fe4]
+V  [jvm.dll+0x7aca21]
+V  [jvm.dll+0x367591]
+V  [jvm.dll+0x78b999]
+V  [jvm.dll+0x3ec83f]
+V  [jvm.dll+0x3ee471]
+C  [jli.dll+0x5297]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8d9c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ff8db577a18, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x000001e6da6b2850 GCTaskThread "GC Thread#0" [stack: 0x00000021eee00000,0x00000021eef00000] [id=221216]
+  0x000001e6da6c4240 ConcurrentGCThread "G1 Main Marker" [stack: 0x00000021eef00000,0x00000021ef000000] [id=222448]
+  0x000001e6da6c4b60 ConcurrentGCThread "G1 Conc#0" [stack: 0x00000021ef000000,0x00000021ef100000] [id=222776]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff8dada9b67]
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x000001e6da640190] Heap_lock - owner thread: 0x000001e6da642b00
+
+Heap address: 0x0000000704800000, size: 4024 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+Heap:
+ garbage-first heap   total 0K, used 0K [0x0000000704800000, 0x0000000800000000)
+  region size 2048K, 0 young (0K), 0 survivors (0K)
+
+[error occurred during error reporting (printing heap information), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff8db193859]
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Events (1 events):
+Event: 0.009 Loaded shared library C:\Program Files\Java\jdk-17\bin\java.dll
+
+
+Dynamic libraries:
+0x00007ff782fc0000 - 0x00007ff782fd0000 	C:\Program Files\Java\jdk-17\bin\javaw.exe
+0x00007ff953c20000 - 0x00007ff953e89000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ff951d60000 - 0x00007ff951e29000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ff950f30000 - 0x00007ff951323000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ff951490000 - 0x00007ff9515db000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ff92a2e0000 - 0x00007ff92a2fb000 	C:\Program Files\Java\jdk-17\bin\VCRUNTIME140.dll
+0x00007ff92a6b0000 - 0x00007ff92a6c9000 	C:\Program Files\Java\jdk-17\bin\jli.dll
+0x00007ff952800000 - 0x00007ff9528b4000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ff9529b0000 - 0x00007ff952a59000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ff9539c0000 - 0x00007ff953a66000 	C:\WINDOWS\System32\sechost.dll
+0x00007ff951e30000 - 0x00007ff951f48000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ff952f30000 - 0x00007ff9530f4000 	C:\WINDOWS\System32\USER32.dll
+0x00007ff9513c0000 - 0x00007ff9513e7000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff934a50000 - 0x00007ff934ce3000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.5074_none_3e0d6f78e32fd63f\COMCTL32.dll
+0x00007ff951ab0000 - 0x00007ff951adb000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ff9515e0000 - 0x00007ff95170d000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ff9517d0000 - 0x00007ff951873000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff93d2d0000 - 0x00007ff93d2db000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ff952a60000 - 0x00007ff952a8f000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ff92e7f0000 - 0x00007ff92e7fc000 	C:\Program Files\Java\jdk-17\bin\vcruntime140_1.dll
+0x00007ff90b290000 - 0x00007ff90b31e000 	C:\Program Files\Java\jdk-17\bin\msvcp140.dll
+0x00007ff8daac0000 - 0x00007ff8db6a0000 	C:\Program Files\Java\jdk-17\bin\server\jvm.dll
+0x00007ff9528c0000 - 0x00007ff9528c8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ff949340000 - 0x00007ff949375000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ff93db80000 - 0x00007ff93db8a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ff953500000 - 0x00007ff953574000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ff94fb50000 - 0x00007ff94fb6b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ff92e220000 - 0x00007ff92e22a000 	C:\Program Files\Java\jdk-17\bin\jimage.dll
+0x00007ff94e240000 - 0x00007ff94e482000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ff953100000 - 0x00007ff95347b000 	C:\WINDOWS\System32\combase.dll
+0x00007ff9528d0000 - 0x00007ff9529a7000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ff9490f0000 - 0x00007ff94912d000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ff9513f0000 - 0x00007ff951489000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ff921700000 - 0x00007ff921725000 	C:\Program Files\Java\jdk-17\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.5074_none_3e0d6f78e32fd63f;C:\Program Files\Java\jdk-17\bin\server
+
+VM Arguments:
+jvm_args: -ea -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -XX:+ShowCodeDetailsInExceptionMessages 
+java_command: org.testng.remote.RemoteTestNG -serport 61961 -protocol json -d D:\Maven\SeleniumJava\test-output D:\Maven\SeleniumJava\TestNGilli.xml
+java_class_path (initial): C:\Users\arvind.chavan\eclipse\java-2024-12\eclipse\configuration\org.eclipse.osgi\529\0\.cp\lib\testng-remote.jar;D:\Maven\SeleniumJava\target\test-classes;D:\Maven\SeleniumJava\target\classes;C:\Users\arvind.chavan\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\arvind.chavan\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\arvind.chavan\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-java\4.29.0\selenium-java-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-api\4.29.0\selenium-api-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.29.0\selenium-chrome-driver-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.29.0\selenium-chromium-driver-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-json\4.29.0\selenium-json-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.29.0\selenium-manager-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.29.0\selenium-devtools-v131-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v132\4.29.0\selenium-devtools-v132-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v133\4.29.0\selenium-devtools-v133-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.29.0\selenium-devtools-v85-4.29.0.jar;C:\Users\arvind.chavan\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.29.0\selenium-edge-driver-4.29.0.jar;C:\
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 2097152                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 264241152                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 4219469824                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 2097152                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool ShowCodeDetailsInExceptionMessages       = true                                   {manageable} {command line}
+   size_t SoftMaxHeapSize                          = 4219469824                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk-17
+PATH=C:/Users/arvind.chavan/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.1.v20241024-1700/jre/bin/server;C:/Users/arvind.chavan/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.1.v20241024-1700/jre/bin;c:\Users\arvind.chavan\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Google\Chrome\Application;C:\Program Files (x86)\TRICENTIS\Tosca Testsuite\ToscaCommander;C:\Program Files\Common Files\Oracle\Java\javapath;D:\D drive data\Maven\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\dotnet\;C:\Users\arvind.chavan\AppData\Local\Programs\Python\Launcher\;C:\Users\arvind.chavan\AppData\Local\Microsoft\WindowsApps;D:\Java\jdk-11.0.25+9;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3.2\bin;C:\Users\arvind.chavan\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.13;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Users\arvind.chavan\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\arvind.chavan\AppData\Local\Programs\Python\Python313\;C:\Users\arvind.chavan\AppData\Local\Programs\Python\Launcher\;C:\Users\arvind.chavan\AppData\Local\Microsoft\WindowsApps;D:\Java\jdk-11.0.25+9;;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3.2\bin;;C:\Users\arvind.chavan\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\arvind.chavan\AppData\Roaming\npm;C:\WINDOWS\system32;
+USERNAME=arvind.chavan
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.5074)
+OS uptime: 21 days 1:34 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 154 stepping 4 microcode 0x423, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv
+
+Memory: 4k page, system-wide physical 16092M (1660M free)
+TotalPageFile size 48981M (AvailPageFile size 94M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 64M, peak: 316M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (17.0.12+8-LTS-286) for windows-amd64 JRE (17.0.12+8-LTS-286), built on Jun  5 2024 06:46:59 by "mach5one" with MS VC++ 17.6 (VS2022)
+
+END.

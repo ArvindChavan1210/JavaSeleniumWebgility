@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="MyTestSuite">
+  <parameter name="store" value="gilli"/>
+  <parameter name="browser" value="firefox" />
+  <test name="Shopify">
+    <classes>
+      <class name="Org.SeleniumJava.ShopifyMewebg.updateProductQuantity"/>
+    </classes>
+  </test>
+</suite>
